@@ -94,9 +94,3 @@ cpu_scheduler.exe      # Windows
 Output from running `cpu_scheduler.exe` with the built-in sample dataset (`Option 2`), Round Robin (`Option 8`, `q = 2`), and Compare All (`Option 9`, `q = 2`):
 
 ![CPU Scheduling Simulator Output](output_screenshot.png)
-
----
-
-## Contributors
-
-- [@tdzoro](https://github.com/tdzoro)
